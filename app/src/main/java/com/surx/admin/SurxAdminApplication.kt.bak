@@ -1,0 +1,12 @@
+package com.surx.admin
+
+import android.app.Application
+import com.google.firebase.FirebaseApp
+
+class SurxAdminApplication : Application() {
+    override fun onCreate() {
+        super.onCreate()
+        FirebaseApp.initializeApp(this)
+        // Initialize DI, Room, etc.
+    }
+}
